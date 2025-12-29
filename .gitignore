@@ -20,3 +20,18 @@ __pycache__/
 /embeds/Flash/v295765-295762/
 /xml/v295145-295127/
 /xml/v295765-295762/
+# macOS
+.DS_Store
+templates/.DS_Store
+
+# Python
+__pycache__/
+venv/
+
+# Assets / temp
+tmp/
+cache/
+
+# Docker (enable later if needed)
+Docker.dmg
+
